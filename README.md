@@ -6,7 +6,9 @@ I studied chemistry at Al-Muthanna University and live in Samawah, southern Iraq
 
 ## What I am building
 
-**[CLIMACT](https://github.com/ali-almohsen/climact)** is a web and phone platform that helps organizations collect field evidence, measure climate projects and report on them, with every figure traceable to its source.
+**[Raqim (رقيم)](https://github.com/ali-almohsen/raqim)** is a web and phone platform that helps organizations collect field evidence, measure climate projects and report on them, with every figure traceable to its source. It begins with Iraq and is built to cover the MENA region.
+
+A raqim is the clay tablet on which the people of ancient Iraq kept their accounts.
 
 - Arabic and English
 - Projects, sites, field forms, review, import and export
@@ -33,6 +35,6 @@ I am looking for an NGO in Iraq to run the first pilot.
 
 <div dir="rtl">
 
-أعمل في السياسات المناخية وبرامج الشباب في العراق، وأبني **CLIMACT**: منصة مفتوحة المصدر بالعربية والإنجليزية تساعد المنظمات على جمع البيانات الميدانية وقياس المشاريع المناخية وإعداد تقاريرها. المنصة قيد التطوير، وأبحث عن منظمة عراقية لأول تجربة ميدانية.
+أعمل في السياسات المناخية وبرامج الشباب في العراق، وأبني **رقيم**: منصة مفتوحة المصدر بالعربية والإنجليزية تساعد المنظمات على جمع البيانات الميدانية وقياس المشاريع المناخية وإعداد تقاريرها. المنصة قيد التطوير، وأبحث عن منظمة عراقية لأول تجربة ميدانية.
 
 </div>
